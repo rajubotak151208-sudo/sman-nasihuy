@@ -1,0 +1,2 @@
+# sman-nasihuy
+sekolah sman
